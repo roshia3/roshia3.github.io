@@ -18,7 +18,7 @@ const C = {
   ruleAccent:     'rgba(179,198,181,0.15)',
 }
 
-const PDF_PATH = '/resume/Roshia_Dutta_Resume.pdf'
+const PDF_PATH = '/resume/Roshia_Dutta_CV.pdf'
 
 // ─── Profile link card ────────────────────────────────────────────────────────
 
@@ -194,7 +194,7 @@ export default function CV() {
                   className="text-[10px] tracking-[0.22em] uppercase font-medium mb-3"
                   style={{ color: C.steelBlue }}
                 >
-                  Resume
+                  Curriculum Vitae
                 </p>
                 <h2
                   className="text-2xl md:text-3xl font-semibold tracking-tight"
@@ -203,7 +203,7 @@ export default function CV() {
                   Roshia Dutta
                 </h2>
                 <p className="text-sm font-light mt-1" style={{ color: C.silverFog }}>
-                  View or download my resume to explore my academic background, research experience, and technical skills.
+                  View or download my academic CV to explore my research experience, education, and technical background.
                 </p>
               </div>
 
@@ -212,7 +212,7 @@ export default function CV() {
                 <div className="flex items-center gap-4 shrink-0">
                   <a
                     href={PDF_PATH}
-                    download="Roshia_Dutta_Resume.pdf"
+                    download="Roshia_Dutta_CV.pdf"
                     className="inline-flex items-center gap-2 px-4 py-2.5 text-xs tracking-[0.14em] uppercase font-medium border transition-all duration-300 hover:bg-sage-mist/10"
                     style={{
                       color: C.porcelain,
@@ -223,7 +223,7 @@ export default function CV() {
                     onMouseLeave={e => { e.currentTarget.style.background = 'rgba(179,198,181,0.05)' }}
                   >
                     <Download size={12} />
-                    Download Resume
+                    Download CV (PDF)
                   </a>
                   <a
                     href={PDF_PATH}
@@ -234,7 +234,7 @@ export default function CV() {
                     onMouseEnter={e => { e.currentTarget.style.color = C.porcelain }}
                     onMouseLeave={e => { e.currentTarget.style.color = C.silverFog }}
                   >
-                    Open PDF
+                    Open CV
                     <ArrowUpRight size={11} />
                   </a>
                 </div>
@@ -260,10 +260,10 @@ export default function CV() {
                 style={{ border: `1px solid ${C.rule}`, background: 'rgba(179,198,181,0.02)' }}
               >
                 <span className="text-sm font-light" style={{ color: 'rgba(200,204,202,0.4)' }}>
-                  Resume PDF will be available soon.
+                  CV PDF will be available soon.
                 </span>
                 <span className="text-[9px] tracking-[0.14em] uppercase" style={{ color: 'rgba(200,204,202,0.2)' }}>
-                  Add the file at public/resume/Roshia_Dutta_Resume.pdf
+                  Add the file at public/resume/Roshia_Dutta_CV.pdf
                 </span>
               </div>
             )}
@@ -277,10 +277,10 @@ export default function CV() {
                 >
                   <iframe
                     src={PDF_PATH}
-                    title="Roshia Dutta — Resume"
+                    title="Roshia Dutta — Curriculum Vitae"
                     className="w-full"
                     style={{
-                      height: '900px',
+                      height: '1100px',
                       display: 'block',
                       background: '#fff',
                     }}
@@ -293,7 +293,7 @@ export default function CV() {
                   style={{ border: `1px solid ${C.rule}`, background: 'rgba(179,198,181,0.02)' }}
                 >
                   <p className="text-sm font-light text-center px-6" style={{ color: C.silverFog }}>
-                    For the best experience, open or download the PDF directly.
+                    For the best experience, open or download the CV directly.
                   </p>
                   <div className="flex flex-col sm:flex-row items-center gap-4">
                     <a
@@ -304,16 +304,16 @@ export default function CV() {
                       style={{ color: C.porcelain, borderColor: C.ruleAccent, background: 'rgba(179,198,181,0.05)' }}
                     >
                       <ArrowUpRight size={12} />
-                      Open PDF
+                      Open CV
                     </a>
                     <a
                       href={PDF_PATH}
-                      download="Roshia_Dutta_Resume.pdf"
+                      download="Roshia_Dutta_CV.pdf"
                       className="inline-flex items-center gap-2 px-5 py-3 text-xs tracking-[0.14em] uppercase font-medium border transition-colors duration-300"
                       style={{ color: C.silverFog, borderColor: C.rule }}
                     >
                       <Download size={12} />
-                      Download Resume
+                      Download CV (PDF)
                     </a>
                   </div>
                 </div>

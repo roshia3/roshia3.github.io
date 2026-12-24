@@ -6,9 +6,9 @@ const PROJECTS = [
   {
     index: '01',
     category: 'Independent Research / Machine Learning',
-    title: 'Can Machine Learning Predict the Stock Market?',
+    title: 'Does Greater Model Complexity Improve Stock Market Prediction?',
     description:
-      'An independent research project investigating NVIDIA\'s next-day stock direction through a comparison of Logistic Regression and Random Forest.',
+      'An empirical study examining whether increasing model complexity improves out-of-sample predictive performance using NVIDIA stock data from 2020 to 2025.',
     link: '/research/quant',
     imageAlt: 'Quantitative research — abstract computational waves',
     imageSrc: '/images/quant-hero-artwork.webp',
