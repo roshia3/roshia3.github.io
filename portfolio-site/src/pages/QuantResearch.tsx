@@ -505,7 +505,7 @@ export default function QuantResearch() {
             <div className="flex flex-wrap gap-x-10 gap-y-4 pt-8 mb-10">
               {[
                 { label: 'Author',      value: 'Roshia Dutta' },
-                { label: 'Affiliation', value: 'University of Washington Bothell' },
+                { label: 'Affiliation', value: 'University of Washington' },
                 { label: 'Category',    value: 'Independent Research · Machine Learning · Quantitative Finance' },
                 { label: 'Year',        value: '2026' },
                 { label: 'Status',      value: 'Research Completed — Manuscript in Preparation for Publication' },
